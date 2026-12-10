@@ -1,0 +1,416 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fa;
+    color: #25334a;
+}
+
+/* HEADER */
+
+.header {
+    background: #101f38;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    background: #3978df;
+    padding: 10px 15px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+.logo h2 {
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.logo small {
+    font-size: 9px;
+    color: #aebbd0;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #dce5f4;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #62a0ff;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(115deg, #101f38, #1d477d);
+    color: white;
+    padding: 75px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.badge {
+    color: #8abaff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #c5d4e8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #3978df;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hero-btn:hover {
+    background: #245db7;
+}
+
+.hero-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    min-width: 250px;
+}
+
+.info-card {
+    background: rgba(255,255,255,0.1);
+    padding: 22px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+}
+
+.info-card h2 {
+    color: #8abaff;
+    margin-bottom: 7px;
+}
+
+.info-card p {
+    font-size: 12px;
+    margin: 0;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.section-tag {
+    color: #3978df;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.form-heading h1 {
+    font-size: 32px;
+    color: #142844;
+    margin: 12px 0;
+}
+
+.form-heading p {
+    color: #778398;
+    margin-bottom: 25px;
+}
+
+.progress-text {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #69788d;
+    border-bottom: 2px solid #dce4ef;
+    padding-bottom: 12px;
+}
+
+
+/* FORM SECTIONS */
+
+.form-section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 22px;
+    border: 1px solid #e8edf4;
+    border-radius: 9px;
+    box-shadow: 0 4px 15px rgba(20,40,68,0.04);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid #e8edf4;
+    padding-bottom: 20px;
+}
+
+.number {
+    background: #eaf1ff;
+    color: #2865c1;
+    padding: 12px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    color: #142844;
+    font-size: 19px;
+}
+
+.section-heading p {
+    color: #8995a6;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+/* INPUT FIELDS */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.field {
+    margin-bottom: 22px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #34445c;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce3ed;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    background: #fff;
+    outline: none;
+    color: #25334a;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #3978df;
+    box-shadow: 0 0 0 3px rgba(57,120,223,0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.field small {
+    color: #8995a6;
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+
+/* DECLARATION */
+
+.declaration {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.declaration input {
+    width: 17px;
+    height: 17px;
+    margin-top: 3px;
+}
+
+.declaration label {
+    font-size: 13px;
+    color: #68758a;
+    line-height: 1.6;
+}
+
+
+/* BUTTONS */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.reset-btn {
+    background: #e8edf4;
+    color: #34445c;
+}
+
+.submit-btn {
+    background: #2865c1;
+    color: white;
+}
+
+.submit-btn:hover {
+    background: #194c9b;
+}
+
+#message {
+    text-align: center;
+    margin-top: 25px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+#message.success {
+    color: #16834b;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #101f38;
+    text-align: center;
+    padding: 35px 20px;
+    color: white;
+}
+
+footer h3 {
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #aebbd0;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 50px 25px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-info {
+        width: 100%;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .form-heading h1 {
+        font-size: 26px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

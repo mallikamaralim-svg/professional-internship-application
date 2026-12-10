@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Internship Application Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        <span class="logo-icon">N</span>
+        <div>
+            <h2>NEXORA</h2>
+            <small>CAREERS & OPPORTUNITIES</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#application">Apply Now</a>
+        <a href="#footer">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="about">
+
+    <div class="hero-content">
+
+        <span class="badge">2027 INTERNSHIP PROGRAM</span>
+
+        <h1>Start Your Career.<br>
+        Build Your Future.</h1>
+
+        <p>
+            Turn your knowledge into real-world experience.
+            Join our internship program and learn, innovate,
+            and grow with industry professionals.
+        </p>
+
+        <a href="#application" class="hero-btn">
+            Apply For Internship →
+        </a>
+
+    </div>
+
+    <div class="hero-info">
+
+        <div class="info-card">
+            <h2>12+</h2>
+            <p>Internship Domains</p>
+        </div>
+
+        <div class="info-card">
+            <h2>100%</h2>
+            <p>Learning Focused</p>
+        </div>
+
+        <div class="info-card">
+            <h2>Remote</h2>
+            <p>Flexible Opportunities</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- APPLICATION FORM -->
+
+<main class="container" id="application">
+
+    <div class="form-heading">
+
+        <span class="section-tag">APPLICATION FORM</span>
+
+        <h1>Internship Application</h1>
+
+        <p>
+            Complete all required fields to submit your application.
+        </p>
+
+        <div class="progress-text">
+            <span>Candidate Registration</span>
+            <span>Application 2027</span>
+        </div>
+
+    </div>
+
+
+    <form id="internshipForm">
+
+
+        <!-- PERSONAL DETAILS -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+                <span class="number">01</span>
+
+                <div>
+                    <h2>Personal Information</h2>
+                    <p>Tell us about yourself.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>First Name *</label>
+                    <input type="text" id="firstName"
+                    placeholder="Enter first name" required>
+                </div>
+
+                <div class="field">
+                    <label>Last Name *</label>
+                    <input type="text" id="lastName"
+                    placeholder="Enter last name" required>
+                </div>
+
+                <div class="field">
+                    <label>Email Address *</label>
+                    <input type="email" id="email"
+                    placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="field">
+                    <label>Phone Number *</label>
+                    <input type="tel" id="phone"
+                    placeholder="10 digit mobile number"
+                    pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="field">
+                    <label>Date of Birth *</label>
+                    <input type="date" id="dob" required>
+                </div>
+
+                <div class="field">
+                    <label>Gender</label>
+                    <select id="gender">
+                        <option value="">Select gender</option>
+                        <option>Female</option>
+                        <option>Male</option>
+                        <option>Other</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="field full">
+                    <label>Current Location *</label>
+                    <input type="text" id="location"
+                    placeholder="City, State" required>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION DETAILS -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+                <span class="number">02</span>
+
+                <div>
+                    <h2>Educational Background</h2>
+                    <p>Provide your current academic details.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>College / University *</label>
+                    <input type="text" id="college"
+                    placeholder="Enter institution name" required>
+                </div>
+
+                <div class="field">
+                    <label>Degree *</label>
+                    <select id="degree" required>
+                        <option value="">Select degree</option>
+                        <option>B.E / B.Tech</option>
+                        <option>BCA</option>
+                        <option>B.Sc</option>
+                        <option>BBA</option>
+                        <option>B.Com</option>
+                        <option>MCA</option>
+                        <option>M.Tech</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Specialization *</label>
+                    <input type="text" id="specialization"
+                    placeholder="e.g. Computer Science" required>
+                </div>
+
+                <div class="field">
+                    <label>Current Year / Semester *</label>
+                    <select id="semester" required>
+                        <option value="">Select semester</option>
+                        <option>1st Year</option>
+                        <option>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+                        <option>5th Semester</option>
+                        <option>6th Semester</option>
+                        <option>7th Semester</option>
+                        <option>8th Semester</option>
+                        <option>Graduate</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Current CGPA *</label>
+                    <input type="number" id="cgpa"
+                    placeholder="e.g. 8.5" min="0" max="10"
+                    step="0.01" required>
+                </div>
+
+                <div class="field">
+                    <label>Graduation Year *</label>
+                    <input type="number" id="graduation"
+                    placeholder="e.g. 2028"
+                    min="2020" max="2040" required>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERNSHIP DETAILS -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+                <span class="number">03</span>
+
+                <div>
+                    <h2>Internship Preferences</h2>
+                    <p>Select your preferred opportunity.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>Internship Position *</label>
+
+                    <select id="position" required>
+                        <option value="">Select position</option>
+                        <option>Full Stack Developer</option>
+                        <option>Frontend Developer</option>
+                        <option>Backend Developer</option>
+                        <option>Python Developer</option>
+                        <option>Java Developer</option>
+                        <option>AI / ML Intern</option>
+                        <option>Data Science Intern</option>
+                        <option>UI / UX Designer</option>
+                        <option>Cyber Security Intern</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Internship Duration *</label>
+
+                    <select id="duration" required>
+                        <option value="">Select duration</option>
+                        <option>1 Month</option>
+                        <option>2 Months</option>
+                        <option>3 Months</option>
+                        <option>6 Months</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Work Mode *</label>
+
+                    <select id="workMode" required>
+                        <option value="">Select work mode</option>
+                        <option>Remote</option>
+                        <option>On-site</option>
+                        <option>Hybrid</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Availability Date *</label>
+                    <input type="date" id="availability" required>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+                <span class="number">04</span>
+
+                <div>
+                    <h2>Skills & Experience</h2>
+                    <p>Showcase your technical knowledge.</p>
+                </div>
+            </div>
+
+            <div class="field">
+
+                <label>Technical Skills *</label>
+
+                <textarea id="skills" rows="3"
+                placeholder="HTML, CSS, JavaScript, Python, Java..."
+                required></textarea>
+
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>Previous Internship Experience</label>
+
+                    <select id="experience">
+                        <option value="">Select option</option>
+                        <option>No experience (Fresher)</option>
+                        <option>Less than 3 months</option>
+                        <option>3 - 6 months</option>
+                        <option>More than 6 months</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Project Experience</label>
+
+                    <input type="text" id="project"
+                    placeholder="Enter your project name">
+                </div>
+
+            </div>
+
+            <div class="field">
+
+                <label>Why do you want this internship? *</label>
+
+                <textarea id="reason" rows="4"
+                placeholder="Tell us about your interest and career goals..."
+                required></textarea>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFESSIONAL LINKS -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+                <span class="number">05</span>
+
+                <div>
+                    <h2>Professional Profiles</h2>
+                    <p>Share your professional online presence.</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>LinkedIn Profile</label>
+                    <input type="url" id="linkedin"
+                    placeholder="https://linkedin.com/in/yourname">
+                </div>
+
+                <div class="field">
+                    <label>GitHub Profile</label>
+                    <input type="url" id="github"
+                    placeholder="https://github.com/yourname">
+                </div>
+
+                <div class="field full">
+                    <label>Upload Resume (PDF) *</label>
+                    <input type="file" id="resume"
+                    accept=".pdf,application/pdf" required>
+                    <small>Maximum file size: 5 MB</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DECLARATION -->
+
+        <div class="declaration">
+
+            <input type="checkbox" id="agreement" required>
+
+            <label for="agreement">
+                I confirm that all information provided in this
+                application is accurate and complete. I agree to
+                the company's recruitment process.
+            </label>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="form-actions">
+
+            <button type="reset" class="reset-btn">
+                Clear Form
+            </button>
+
+            <button type="submit" class="submit-btn">
+                Submit Application →
+            </button>
+
+        </div>
+
+        <div id="message"></div>
+
+    </form>
+
+</main>
+
+
+<footer id="footer">
+
+    <h3>NEXORA</h3>
+
+    <p>Building Tomorrow's Professionals Today.</p>
+
+    <p class="copyright">
+        © 2027 Nexora Careers. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
